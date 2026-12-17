@@ -18,7 +18,7 @@ I look at the fallout of the Taliban's ban on opium cultivation in Afghanistan. 
 With [Zach Porreca](https://zachporreca.github.io/) and [Adam Scavette](https://adamscavette.github.io/). *[Revisions requested at the Journal of Regional Science]*
 We document how the introduction of fentanyl into the drug supply has shifted the geographic concentration of overdoses towards more urban locations.
 
-**[Using Seizures and Wastewater Data to Infer Cocaine Flows in Europe]**  
+**Using Seizures and Wastewater Data to Infer Cocaine Flows in Europe**  
 With [Siddharth Chandra](https://chandr45.wixsite.com/siddharth-chandra).
 We develop new methods to infer trafficking connections in Europe's cocaine market using data from seizures and wastewater consumption data.
 
